@@ -317,6 +317,62 @@ window.MODULES.push({
       ]
     },
     {
+      id: "r-breathing",
+      title: "Breathing — when to inhale & exhale",
+      tag: "Technique",
+      lead: "One rule covers almost every exercise: breathe IN as you lower, breathe OUT as you push or pull the hard part.",
+      illo: `<svg viewBox="0 0 380 230" xmlns="http://www.w3.org/2000/svg">
+        <text class="txta" x="52" y="28">INHALE ↓ (easy phase)</text>
+        <circle class="ln2" cx="90" cy="86" r="12"/>
+        <path class="ln2" d="M90 98 L90 132"/>
+        <path class="ln2" d="M90 108 L64 128 M90 108 L116 128"/>
+        <path class="ln2" d="M90 132 L74 128 L60 160 M90 132 L108 130 L124 160"/>
+        <path class="tl" d="M150 100 q22 -6 44 0" style="stroke-width:2.5"/>
+        <path class="tl" d="M186 92 l10 8 l-10 8" style="stroke-width:2.5"/>
+        <text class="txt" x="150" y="132">lowering into the</text>
+        <text class="txt" x="150" y="146">rep — fill the belly</text>
+        <line class="gr" x1="24" y1="176" x2="356" y2="176"/>
+        <text class="txta" x="52" y="204" style="fill:var(--accent2)">EXHALE ↑ (the effort)</text>
+        <path class="ac2" d="M266 214 q22 -6 44 0" style="stroke-width:2.5"/>
+        <path class="ac2" d="M302 206 l10 8 l-10 8" style="stroke-width:2.5"/>
+      </svg>`,
+      caption: "Inhale on the way down (the easy phase), exhale through the sticking point (the effort).",
+      body: [
+        { h: "The one rule to remember" },
+        { p: "<strong>Exhale on exertion.</strong> Breathe out during the hardest part of the rep — the pushing or lifting — and breathe in during the easier lowering part. That's it. If you remember nothing else, this covers you on every machine and free-weight exercise in this app." },
+        { h: "It in action" },
+        { table: {
+          head: ["Exercise", "Inhale (down / easy)", "Exhale (the effort)"],
+          rows: [
+            ["Squat", "Lowering into the squat", "Standing back up"],
+            ["Bench / push-up", "Lowering the weight to your chest", "Pressing away"],
+            ["Overhead press", "Lowering to your shoulders", "Pressing overhead"],
+            ["Row / pulldown", "Letting the weight stretch out", "Pulling toward you"],
+            ["Deadlift / RDL", "Lowering the bar (hips back)", "Standing up / driving hips"],
+            ["Biceps curl", "Lowering the weight", "Curling it up"]
+          ]
+        }},
+        { h: "Why this way" },
+        { list: [
+          "Exhaling through the sticking point keeps a firm, braced core exactly when the load is heaviest.",
+          "It stops you from unconsciously holding your breath the whole set, which spikes blood pressure and leaves you dizzy.",
+          "It gives every rep a natural, repeatable rhythm — one breath cycle per rep."
+        ]},
+        { h: "Two practical notes" },
+        { list: [
+          "<strong>Never hold your breath for a whole set.</strong> Getting light-headed or seeing spots means you're holding too long — breathe.",
+          "<strong>Planks and carries are the exception:</strong> there's no up/down phase, so just breathe slow and steady <em>behind</em> a braced core — don't hold.",
+          "<strong>Don't overthink it.</strong> On lighter sets, natural breathing is fine. The exhale-on-effort cue matters most as weights get challenging."
+        ]},
+        { note: "<b>The pattern in four words:</b> inhale down, exhale up. Say it on your first few sessions and it becomes automatic fast." }
+      ],
+      key: [
+        "Exhale on exertion: breathe out on the push/pull, in on the lowering.",
+        "One breath cycle per rep — never hold your breath for a whole set.",
+        "Planks & carries: breathe steadily behind a braced core instead."
+      ]
+    },
+    {
       id: "r-sleep",
       title: "Sleep & rest days — where growth happens",
       tag: "Recovery",
