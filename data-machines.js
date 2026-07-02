@@ -184,7 +184,7 @@ window.MODULES.push({
         <line class="gr" x1="40" y1="240" x2="340" y2="240"/>
         <path class="gr" d="M300 240 V30 H180"/>
         <circle class="gr" cx="180" cy="34" r="8" fill="none"/>
-        <line class="ln2" x1="180" y1="42" x2="180" y2="66" style="stroke:#4a5468"/>
+        <line class="ln2" x1="180" y1="42" x2="180" y2="66" style="stroke:var(--ink-faint)"/>
         <line class="ac" x1="112" y1="70" x2="248" y2="70"/>
         <circle class="ln2" cx="180" cy="112" r="12"/>
         <path class="ln2" d="M180 124 L180 178"/>
@@ -240,7 +240,7 @@ window.MODULES.push({
         <line class="gr" x1="30" y1="216" x2="350" y2="216"/>
         <rect class="fl2" x="286" y="150" width="24" height="66" rx="5"/>
         <circle class="gr" cx="298" cy="140" r="8" fill="none"/>
-        <line class="ln2" x1="290" y1="140" x2="196" y2="128" style="stroke:#4a5468"/>
+        <line class="ln2" x1="290" y1="140" x2="196" y2="128" style="stroke:var(--ink-faint)"/>
         <circle class="ln2" cx="130" cy="76" r="12"/>
         <path class="ln2" d="M130 88 L134 160"/>
         <path class="ln2" d="M132 100 L172 120 L196 128"/>

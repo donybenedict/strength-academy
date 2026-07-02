@@ -260,8 +260,8 @@
       '<button data-side="front" class="' + (side === "front" ? "active" : "") + '">Front</button>' +
       '<button data-side="back" class="' + (side === "back" ? "active" : "") + '">Back</button></div>' +
       '<div class="bodymap-stage">' + bodySVG(side, [], true) + "</div>" +
-      '<div class="map-legend"><span><i style="background:var(--card2)"></i>Not yet learned</span>' +
-      '<span><i style="background:#2a5f46"></i>Learned</span></div>' +
+      '<div class="map-legend"><span><i style="background:#d7dde8"></i>Not yet learned</span>' +
+      '<span><i style="background:var(--green)"></i>Learned</span></div>' +
       '<p class="map-hint">' + (side === "front"
         ? "Front: shoulders · chest · biceps · forearms · abs · obliques · quads"
         : "Back: traps · lats · triceps · lower back · glutes · hamstrings · calves") + "</p>";
@@ -368,7 +368,7 @@
       '<p class="screen-sub">This tracks what you\'ve studied in the app — not your gym workouts.</p>' +
       '<div class="card"><div class="ring-wrap"><svg viewBox="0 0 180 180">' +
       '<defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">' +
-      '<stop offset="0" stop-color="#ff6a3d"/><stop offset="1" stop-color="#ffb03d"/></linearGradient></defs>' +
+      '<stop offset="0" stop-color="#c2431a"/><stop offset="1" stop-color="#955f08"/></linearGradient></defs>' +
       '<circle class="ring-bg" cx="90" cy="90" r="' + R + '"/>' +
       '<circle class="ring-fg" cx="90" cy="90" r="' + R + '" stroke-dasharray="' + C + '" stroke-dashoffset="' + off + '"/>' +
       '<text class="ring-num" x="90" y="88" text-anchor="middle">' + op.pct + "%</text>" +

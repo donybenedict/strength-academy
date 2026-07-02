@@ -527,7 +527,7 @@ window.MODULES.push({
       lead: "Every one of these is avoidable with what you now know. Consider this the final boss of the curriculum.",
       illo: `<svg viewBox="0 0 380 230" xmlns="http://www.w3.org/2000/svg">
         <path class="ac" d="M60 190 Q120 60 320 44" style="stroke-width:4"/>
-        <path class="ln2 dash" d="M60 190 Q200 180 250 120 Q270 84 240 70 Q210 62 214 96 Q222 140 320 150" style="stroke:#5d6675"/>
+        <path class="ln2 dash" d="M60 190 Q200 180 250 120 Q270 84 240 70 Q210 62 214 96 Q222 140 320 150" style="stroke:var(--ink-faint)"/>
         <circle cx="60" cy="190" r="7" fill="var(--accent2)"/>
         <text class="txt" x="40" y="214">start</text>
         <text class="txta" x="252" y="30">consistent basics</text>
